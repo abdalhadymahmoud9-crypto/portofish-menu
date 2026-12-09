@@ -1,0 +1,65 @@
+القسم,اسم الصنف,المكونات,السعر
+SEAFOOD,قاروص صينية ريد صوص,Red sauce tray of sea bass,ASK
+SEAFOOD,طاجن بطارخ كاري,Curry Hard roe,ASK
+SEAFOOD,سيبيا محشية (كيلو),Stuffed Squid (1kilo),1000
+SEAFOOD,بيض سيبيا (كيلو),Squid eggs (1 kilo),800
+SEAFOOD,بكلويز (كيلو),Clams (1kilo),600
+SEAFOOD,بطارخ (كيلو),Hard roe (1 kilo),1400
+SEAFOOD,بطارخ مملحة (كيلو),Salted hard roe (1 kilo),4000
+بحريات,كفتة جمبري (كيلو),,515
+بحريات,كفتة جمبري مخصوص (كيلو),,665
+بحريات,كبيبة جمبري (كيلو),,515
+بحريات,سيبيا طاجن كيلو (صلصة - كريمة),,850
+بحريات,سيبيا (كيلو) (مقلي-مشوي-فاهيتا),,900
+بحريات,صينية جمبري اسباجتي ريد صوص,,ASK
+بحريات,قاروص صينية وايت صوص,,ASK
+الطواجن CASSEROLE,طاجن بطارخ (كاري - كريمة),Hard roe (curry-cream),
+الطواجن CASSEROLE,طاجن سي فود جمبري + سيبيا (صلصة - كريمة),shrimp+squid (sauce-cream),380
+الطواجن CASSEROLE,طاجن سي فود جمبري + سيبيا + بطارخ (صلصة - كريمة),SeaFood shrimp + squid + roe (sauce-cream),530
+الطواجن CASSEROLE,طاجن سي فود جمبري + سيبيا + بطارخ + كابوريا + بيض سيبيا (صلصة - كريمة),SeaFood +shrimp + squid +roe+ crab squid eggs (sauce-cream),580
+FISH (TODAY'S PRICES),بوري (ردة - اسكندراني - زيت و ليمون),Mullet fish (grilled-Vegetable Baked - lemon & oil),ASK
+FISH (TODAY'S PRICES),بوري (سنجاري - صلصة - كريمة),Mullet fish (singary-sauce-cream),ASK
+FISH (TODAY'S PRICES),لوت (مقلي - زيت و ليمون - مشوي جريل),Argyrosomus regius fish (fried - lemon & oil-grilled),ASK
+FISH (TODAY'S PRICES),لوت (سنجاري - صلصة - كريمة),Argyrosomus regius fish (singary-sauce-cream),ASK
+FISH (TODAY'S PRICES),دنيس (مقلي - ردة - زيت و ليمون),Bream fish (fried-grilled-lemon & oil),ASK
+FISH (TODAY'S PRICES),دنيس (سنجاري - صلصة - كريمة),Bream fish (singary-sauce-cream),ASK
+FISH (TODAY'S PRICES),قاروص (مقلي - ردة - زيت و ليمون - اسكندراني),Bass sea fish (fried-grilled-lemon & oil-Vegetable Baked),ASK
+FISH (TODAY'S PRICES),قاروص (سنجاري - صلصة - كريمة),Bass sea fish (singary-sauce-cream),ASK
+FISH (TODAY'S PRICES),كابوريا (مسلوق - مشوي),Crab (grilled-boiled),ASK
+FISH (TODAY'S PRICES),كابوريا (مخلية - بشاميل),Crab (boneless-cream sauce),ASK
+FISH (TODAY'S PRICES),استاكوزا ( مشوي - تورنادو),Lobster (grilled-tornado),ASK
+الشوربة SOUP,شوربة سي فود,,175
+الشوربة SOUP,شوربة سي فود مخلية,,185
+الشوربة SOUP,شوربة جمبري (حمراء - كريمة),,175
+الشوربة SOUP,شوربة جمبري بطارخ,,190
+الشوربة SOUP,شوربة جمبري بطارخ مخصوص,,200
+الشوربة SOUP,شوربة بورتو مخصوص,,200
+الشوربة SOUP,شوربة تايلاندي,,190
+الشوربة SOUP,شوربة سي فود تشافير ديش,,175
+الشوربة SOUP,شوربة بكلويز,,ASK
+السلطات SALAD,سلطة شرقي ٣ طبق,,65
+السلطات SALAD,سلطة طحينة,,25
+السلطات SALAD,سلطة بابا غنوج,,25
+السلطات SALAD,سلطة بنجر,,25
+السلطات SALAD,سلطة حمص,,25
+السلطات SALAD,سلطة طماطم متبلة,,25
+السلطات SALAD,مخللات متنوعة,,25
+السلطات SALAD,سلطة رنجة بالطحينة,,45
+السلطات SALAD,سلطة كافيار,,40
+السلطات SALAD,سلطة كولوسلو,,30
+السلطات SALAD,سلطة ثومية,,30
+السلطات SALAD,باذنجان + فلفل مقلي,,35
+السلطات SALAD,سلطة خضراء,,45
+السلطات SALAD,رنجة قطع,,95
+السلطات SALAD,جمبري كوكتيل,,140
+الطلبات,بيض سيبيا (مقلي - مشوي),,310
+الطلبات,بيض سيبيا طاجن (صلصة - كريمة),,380
+الطلبات,بكلويز (مسلوق - مشوي),,190
+الطلبات,بلح البحر (ثوم وكرفس),,210
+الطلبات,كابوريا بشاميل (٣ قطع),,200
+الطلبات,شيش سالمون مشوي,,320
+الطلبات,شيش وقار,,380
+الطلبات,شيش لوت مشوي,,280
+الطلبات,فتة سي فود,,250
+الطلبات,كشري سي فود,,250
+الطلبات,مسقعة سي فود,,300
